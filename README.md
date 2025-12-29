@@ -58,8 +58,8 @@ Blogging-Platform-New/
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/YOUR_USERNAME/blogging-platform.git
-cd blogging-platform
+git clone https://github.com/CHANDRUK3/Blogging-Platform.git
+cd Blogging-Platform
 ```
 
 2. Install frontend dependencies:
@@ -146,4 +146,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 Your Name - your.email@example.com
 
-Project Link: [https://github.com/YOUR_USERNAME/blogging-platform](https://github.com/YOUR_USERNAME/blogging-platform)
+Project Link: [https://github.com/CHANDRUK3/Blogging-Platform](https://github.com/CHANDRUK3/Blogging-Platform)
